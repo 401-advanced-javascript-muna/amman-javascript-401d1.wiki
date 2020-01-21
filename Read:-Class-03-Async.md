@@ -22,3 +22,6 @@ where variables and function declarations are on the top of their scope before c
 * Once the external API has completed it’s task, it will pass any results into the callback and enqueue the callback on V8’s callback queue.
 * Functions stored on the callback queue are not executing, they are only waiting to be put onto the call stack.
 
+## The Event Loop
+** if the call stack is empty will dequeue callbacks from the V8 callback queue and pushing them on to the call stack.**
+
