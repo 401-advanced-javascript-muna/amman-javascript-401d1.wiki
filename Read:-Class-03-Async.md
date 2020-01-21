@@ -23,5 +23,5 @@ where variables and function declarations are on the top of their scope before c
 * Functions stored on the callback queue are not executing, they are only waiting to be put onto the call stack.
 
 ## The Event Loop
-** if the call stack is empty will dequeue callbacks from the V8 callback queue and pushing them on to the call stack.**
+**if the call stack is empty will dequeue callbacks from the V8 callback queue and pushing them on to the call stack.**
 
