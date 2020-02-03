@@ -1,13 +1,15 @@
 # OAuth
 
 ## OAUTH2.0
-If you’ve ever seen and/or used the pop-up dialog box to “Login With Google” (or Facebook, or Github), you’ve used OAuth as a client (user). What’s really going on? Officially, OAuth is “an open standard for access delegation” … In other words, OAuth serves as a way to give users the ability to grant application access to services, without giving the application their password.
+ OAuth serves as a way to give users the ability to grant application access to services, without giving the application their password.
 
-When you “Login with Google”, you’ve actually given the application (or website) the keys to some of your personal information and access levels at Google. Generally, sites and apps use this as a simplified way of having you login through one system … but if they’ve asked for it (and you agreed to it), the application can also do things such as create or delete documents or access other services “as you”. When you “Login with Google” the application that requested that, for all intents and purposes, Is You … which means it can effectively do things at Google (or facebook, or wherever) as though it was you at the keyboard.
+When you “Login with Google”, you’ve actually given the application (or website) the keys to some of your personal information and access levels at Google.
+ Generally, sites and apps use this as a simplified way of having you login through one system … but if they’ve asked for it (and you agreed to it), the application can also do things such as create or delete documents or access other services “as you”. When you “Login with Google” the application that requested that, for all intents and purposes, Is You … which means it can effectively do things at Google (or facebook, or wherever) as though it was you at the keyboard.
 
-What are some of the benefits as a client/user to using OAuth?
+**What are some of the benefits as a client/user to using OAuth?**
 As an application developer, why would you choose this over creating your own login system?
 How does OAuth work?
+
 Through a series of “handshakes”, an application such as an Express Web Server asks the user if it’s ok to login as them at some remote service, and then begins the process of authentication and access.
 
 Application spawns the “Login Using xxx” window, asking for specific permissions
