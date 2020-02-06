@@ -9,7 +9,7 @@ Edge - The edge in a tree is the link between a parent and child node
 Leaf - A leaf is a node that does not contain any children
 Height - The height of a tree is determined by the number of edges from the root to the bottommost node
 
-## Traversals
+## Traversals (search)
 ## Depth First
 Depth first traversal is where we prioritize going through the depth (height) of the tree first. There are multiple ways to carry out depth first traversal, and each method changes the order in which we search/print the root. Here are three methods for depth first traversal:
 
