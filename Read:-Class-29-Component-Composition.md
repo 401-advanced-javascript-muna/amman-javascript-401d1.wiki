@@ -14,5 +14,6 @@ In practice, then, use the router component to look at either `/` or `/stuff` an
 
 `
  <Route exact path="/" component={Home} />
+
  <Route exact path="/stuff" render={() => <List>{items}</List>} />
 `
