@@ -13,5 +13,10 @@ To use Browser Router properly, you eliminate your use of `<a>` tags and instead
 In practice, then, use the router component to look at either `/` or `/stuff` and based on that, displaying either the Home or the List component
 
 ` <Route exact path="/" component={Home} />
-
  <Route exact path="/stuff" render={() => <List>{items}</List>} />`
+
+***
+
+## Component Composition - Logical
+
+you are sending your child components the raw data and allowing them to render the output as they decide.
